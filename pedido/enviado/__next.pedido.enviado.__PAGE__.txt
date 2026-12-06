@@ -1,0 +1,36 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/240gn4d2vm6t1.js"
+4:"/_next/static/chunks/04q477hhd9fk6.js"
+5:"/_next/static/chunks/3pwndstkb6tbs.js"
+6:"/_next/static/chunks/1v-y2m2jflc3c.js"
+7:"/_next/static/chunks/3zpw7xtpqsee-.js"
+8:"/_next/static/chunks/02mmwwa96froc.js"
+9:"/_next/static/chunks/3s1qdqa_6-yif.js"
+a:"/_next/static/chunks/30g_yslxsdj18.js"
+b:"/_next/static/chunks/39_7g9ept4s8g.js"
+c:I[39756,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"default"]
+d:I[37457,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"default"]
+14:"/_next/static/chunks/1lrb404syd4vg.js"
+15:I[33844,["$3","$4","$5","$6","$7","$8","$9","$a","$b","$14"],"PedidoEnviado"]
+16:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"$1c"]
+1e:I[27201,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"IconMark"]
+f:X
+f:C
+10:X
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"px-(--margem) pt-(--topo-pagina) pb-(--secao)","children":[["$","p",null,{"className":"text-rotulo font-medium uppercase tracking-rotulo-solto text-rose","children":"— Quase lá"}],["$","h1",null,{"className":"mt-4 font-display text-h1","children":"Seu pedido foi aberto no WhatsApp"}],["$","$L15",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1lrb404syd4vg.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$10"}}]]
+11:[["children",{"s":"enviado","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@12","v":"$f","s":"$10"},"c":"$Q13"}]]
+1:[["children",{"s":"pedido","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@e","v":"$f","s":"$10"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pedido aberto no WhatsApp | Essenza Store"}],["$","meta","1",{"name":"description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Pedido aberto no WhatsApp | Essenza Store"}],["$","meta","4",{"property":"og:description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","meta","5",{"property":"og:site_name","content":"Essenza Store"}],["$","meta","6",{"property":"og:locale","content":"pt_BR"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Pedido aberto no WhatsApp | Essenza Store"}],["$","meta","10",{"name":"twitter:description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.3gary53ascjwr.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1e","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$10"}},"u":"$@20","b":"lMnSjMgmLUpAHZgzeUIA3"}
+18:null
+20:true
+10:300
+10:C
+12:"$undefined"
+e:"$undefined"
+1f:"$undefined"
+19:"$undefined"
