@@ -1,17 +1,17 @@
 2:"$Sreact.fragment"
 3:"/_next/static/chunks/240gn4d2vm6t1.js"
-4:"/_next/static/chunks/04q477hhd9fk6.js"
-5:"/_next/static/chunks/3pwndstkb6tbs.js"
-6:"/_next/static/chunks/1v-y2m2jflc3c.js"
-7:"/_next/static/chunks/3zpw7xtpqsee-.js"
-8:"/_next/static/chunks/02mmwwa96froc.js"
-9:"/_next/static/chunks/3s1qdqa_6-yif.js"
-a:"/_next/static/chunks/30g_yslxsdj18.js"
-b:"/_next/static/chunks/39_7g9ept4s8g.js"
+4:"/_next/static/chunks/1uf50fx0hu4tp.js"
+5:"/_next/static/chunks/2j4wihn2dkw4r.js"
+6:"/_next/static/chunks/3pwndstkb6tbs.js"
+7:"/_next/static/chunks/4162qc4o64e3v.js"
+8:"/_next/static/chunks/30g_yslxsdj18.js"
+9:"/_next/static/chunks/3zpw7xtpqsee-.js"
+a:"/_next/static/chunks/39_7g9ept4s8g.js"
+b:"/_next/static/chunks/3dk7q-22056qa.js"
 c:I[39756,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"default"]
 d:I[37457,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"default"]
 12:"$Sreact.suspense"
-13:"/_next/static/chunks/1ls5i1-thxqem.js"
+13:"/_next/static/chunks/1cw-pjjlp14jd.js"
 14:"FavoritosConteudo"
 15:I[50808,["$3","$4","$5","$6","$7","$8","$9","$a","$b","$13"],"$14"]
 16:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"OutletBoundary"]
@@ -23,9 +23,9 @@ d:I[37457,["$3","$4","$5","$6","$7","$8","$9","$a","$b"],"default"]
 f:X
 f:C
 10:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"px-(--margem) pt-(--topo-pagina) pb-(--secao)","children":[["$","p",null,{"className":"text-rotulo font-medium uppercase tracking-rotulo-solto text-rose","children":[["$","span",null,{"aria-hidden":"true","children":"— "}],"Guardadas no seu aparelho"]}],["$","h1",null,{"className":"mt-4 font-display text-h1","children":"Favoritos"}],["$","$12",null,{"fallback":["$","div",null,{"className":"mt-12 min-h-64","aria-hidden":"true"}],"children":["$","$L15",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1ls5i1-thxqem.js","async":true}]],["$","$L16",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$10"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"px-(--margem) pt-(--topo-pagina) pb-(--secao)","children":[["$","p",null,{"className":"text-rotulo font-medium uppercase tracking-rotulo-solto text-rose","children":[["$","span",null,{"aria-hidden":"true","children":"— "}],"Guardadas no seu aparelho"]}],["$","h1",null,{"className":"mt-4 font-display text-h1","children":"Favoritos"}],["$","$12",null,{"fallback":["$","div",null,{"className":"mt-12 min-h-64","aria-hidden":"true"}],"children":["$","$L15",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1cw-pjjlp14jd.js","async":true}]],["$","$L16",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$10"}}]]
 1:[["children",{"s":"favoritos","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@e","v":"$f","s":"$10"},"c":"$Q11"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Favoritos | Essenza Store"}],["$","meta","1",{"name":"description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","meta","3",{"property":"og:title","content":"Favoritos | Essenza Store"}],["$","meta","4",{"property":"og:description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","meta","5",{"property":"og:site_name","content":"Essenza Store"}],["$","meta","6",{"property":"og:locale","content":"pt_BR"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Favoritos | Essenza Store"}],["$","meta","10",{"name":"twitter:description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.3gary53ascjwr.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$10"}},"u":"$@1f","b":"lMnSjMgmLUpAHZgzeUIA3"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Favoritos | Essenza Store"}],["$","meta","1",{"name":"description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","meta","3",{"property":"og:title","content":"Favoritos | Essenza Store"}],["$","meta","4",{"property":"og:description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","meta","5",{"property":"og:site_name","content":"Essenza Store"}],["$","meta","6",{"property":"og:locale","content":"pt_BR"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Favoritos | Essenza Store"}],["$","meta","10",{"name":"twitter:description","content":"Moda fitness feminina em Goiânia. Conjuntos, macacões e shorts pra treinar com conforto e sustentação. Pedido pelo WhatsApp."}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.3gary53ascjwr.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$10"}},"u":"$@1f","b":"ezhHctcRQHD-b7Qrmbe4S"}
 17:null
 1f:true
 10:300
