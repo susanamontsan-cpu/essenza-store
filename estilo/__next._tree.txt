@@ -4,4 +4,4 @@
 :HL["/_next/static/media/jost_latin_wght_normal-s.p.2_4ymh7gr-8lu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"estilo","h":64,"c":"$Q2"}]]
-0:{"b":"ezhHctcRQHD-b7Qrmbe4S","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"WeQ-2JUS_EeVPC_6yndkr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
